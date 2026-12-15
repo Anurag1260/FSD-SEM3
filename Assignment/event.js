@@ -9,6 +9,5 @@ emitter.on("response", (name, id) => {
 emitter.on("response", (name, id) => {
     console.log("Your ID is", id);
 });
+emitter.emit("response", "Anurag ","34");
 
-
-emitter.emit("response", "Anurag", 151);
